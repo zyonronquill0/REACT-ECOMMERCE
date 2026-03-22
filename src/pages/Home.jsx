@@ -6,7 +6,7 @@ const Home = () => {
     const [products, setProducts] = useState([]);
 
     useEffect(() => {
-        fetch("https://react-ecommerce-backend-b6h5.onrender.com")
+        fetch("https://react-ecommerce-backend-b6h5.onrender.com/api/products")
             .then((res) => res.json())
             .then((data) => {
                 const formatted = data.map(item => ({
