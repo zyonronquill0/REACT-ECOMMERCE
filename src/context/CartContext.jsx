@@ -1,6 +1,5 @@
 import React, { createContext, useState, useEffect } from 'react';
 
-// ADDED 'export' HERE - This was causing the [MISSING_EXPORT] error
 export const CartContext = createContext();
 
 export const CartProvider = ({ children }) => {

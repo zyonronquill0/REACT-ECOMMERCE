@@ -6,13 +6,13 @@ const Sidebar = ({ selectedCategory, setSelectedCategory }) => {
 
     useEffect(() => {
         // Fetch categories
-        fetch("http://localhost:5000/api/categories")
+        fetch("https://react-ecommerce-backend-b6h5.onrender.com/")
             .then((res) => res.json())
             .then((data) => setCategories(data))
             .catch((error) => console.error("Error fetching categories:", error));
 
         // Fetch all products to calculate counts for the badges
-        fetch("http://localhost:5000/api/products")
+        fetch("https://react-ecommerce-backend-b6h5.onrender.com/")
             .then((res) => res.json())
             .then((data) => setProducts(data))
             .catch((error) => console.error("Error fetching products:", error));

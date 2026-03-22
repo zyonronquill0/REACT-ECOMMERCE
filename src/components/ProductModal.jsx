@@ -36,7 +36,7 @@ const ProductModal = ({ product, show, handleClose }) => {
                                         className="btn btn-primary btn-lg"
                                         onClick={() => {
                                             addToCart(product);
-                                            handleClose(); // Close after adding
+                                            handleClose(); 
                                         }}
                                     >
                                         <i className="fas fa-cart-plus me-2"></i> Add to Cart
