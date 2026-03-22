@@ -28,7 +28,7 @@ const ProductList = () => {
     }, [products, searchTerm, selectedCategory]);
 
     useEffect(() => {
-        fetch("https://react-ecommerce-backend-b6h5.onrender.com/")
+        fetch("https://react-ecommerce-backend-b6h5.onrender.com/api/products")
             .then((res) => res.json())
             .then((data) => {
                 setProducts(data);
